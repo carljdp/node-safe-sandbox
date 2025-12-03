@@ -1,0 +1,14 @@
+{
+  "name": "node-safe-sandbox",
+  "version": "0.0.1",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Carl J du Preez <carljdp@gmail.com> (https://linktr.ee/CarlJdP)",
+  "license": "Proprietary",
+  "type": "module",
+  "private": true
+}
